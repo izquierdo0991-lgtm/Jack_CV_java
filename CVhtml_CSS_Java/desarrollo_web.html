@@ -1,0 +1,127 @@
+<!-- TÍTULO PRINCIPAL -->
+<h1>Crea tu pagina web desde 0</h1>
+
+<!-- INICIO DEL FORMULARIO -->
+<form action="https://getform.io/f/bolznepa" method="POST">
+
+  <!-- SECCIÓN DE DATOS PERSONALES -->
+  <h2>Datos personales</h2>
+
+  <!-- CAMPO NOMBRE -->
+  <label for="nombre">Nombre:</label>
+  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+  <br><br>
+
+  <!-- CAMPO APELLIDOS -->
+  <label for="apellidos">Apellidos:</label>
+  <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos" required>
+  <br><br>
+
+  <!-- CAMPO CORREO -->
+  <label for="correo">Correo electrónico:</label>
+  <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+  <br><br>
+
+  <!-- CAMPO TELÉFONO -->
+  <label for="telefono">Teléfono:</label>
+  <input type="tel" id="telefono" name="telefono" placeholder="+34 600 123 456">
+  <br><br>
+
+  <!-- SECCIÓN DE INFORMACIÓN DEL PROYECTO -->
+  <h2>Información del proyecto</h2>
+
+  <!-- CAMPO TIPO DE PROYECTO -->
+  <label for="tipo">Tipo de proyecto:</label>
+  <select id="tipo" name="tipo" required>
+    <option value="">Selecciona una opción</option>
+    <option value="tienda">Tienda online</option>
+    <option value="blog">Blog</option>
+    <option value="portafolio">Portafolio</option>
+    <option value="corporativa">Página corporativa</option>
+    <option value="otro">Otro</option>
+  </select>
+  <br><br>
+
+  <!-- CAMPO PRESUPUESTO -->
+  <label for="presupuesto">Presupuesto estimado (€):</label>
+  <input type="number" id="presupuesto" name="presupuesto" min="100" max="10000" placeholder="Ej: 800" required>
+  <br><br>
+
+  <!-- CAMPO PLAZO -->
+  <label for="plazo">Plazo deseado (semanas):</label>
+  <input type="number" id="plazo" name="plazo" min="1" max="52" placeholder="Ej: 4" required>
+  <br><br>
+
+  <!-- CAMPO DESCRIPCIÓN -->
+  <label for="descripcion">Describe tu proyecto:</label>
+  <br>
+  <textarea id="descripcion" name="descripcion" cols="30" rows="6" placeholder="Cuéntame tu idea o tus necesidades..." required></textarea>
+  <br><br>
+
+  <!-- SECCIÓN DE PREFERENCIAS -->
+  <h2>Preferencias</h2>
+
+  <!-- CAMPO COLOR FAVORITO -->
+  <label for="color">Color principal de la web:</label>
+  <input type="color" id="color" name="color">
+  <br><br>
+
+  <!-- CAMPO ESTILO DE DISEÑO -->
+  <p>Estilo de diseño preferido:</p>
+  <label for="moderno">Moderno</label>
+  <input type="radio" id="moderno" name="estilo" value="moderno">
+
+  <label for="minimalista">Minimalista</label>
+  <input type="radio" id="minimalista" name="estilo" value="minimalista">
+
+  <label for="colorido">Colorido</label>
+  <input type="radio" id="colorido" name="estilo" value="colorido">
+  <br><br>
+
+  <!-- CAMPO FUNCIONALIDADES DE LA WEB -->
+  <p>¿Qué quieres incluir en tu web?</p>
+  <label for="contacto">Formulario de contacto</label>
+  <input type="checkbox" id="contacto" name="caracteristicas[]" value="contacto">
+
+  <label for="tienda">Tienda online</label>
+  <input type="checkbox" id="tienda" name="caracteristicas[]" value="tienda">
+
+  <label for="blog">Blog</label>
+  <input type="checkbox" id="blog" name="caracteristicas[]" value="blog">
+
+  <label for="galeria">Galería</label>
+  <input type="checkbox" id="galeria" name="caracteristicas[]" value="galeria">
+  <br><br>
+
+  <!-- SECCIÓN DE ARCHIVOS -->
+  <h2>Archivos adicionales</h2>
+  <label for="archivo">Sube ideas o imágenes (opcional):</label>
+  <input type="file" id="archivo" name="archivo">
+  <br><br>
+
+  <!-- SECCIÓN DE DISPONIBILIDAD -->
+  <h2>Disponibilidad</h2>
+  <label for="inicio">¿Cuándo quieres empezar?</label>
+  <select name="inicio" id="inicio">
+    <option value="inmediato">Inmediato</option>
+    <option value="1semana">En una semana</option>
+    <option value="1mes">En un mes</option>
+  </select>
+  <br><br>
+
+  <!-- CAMPO NIVEL DE URGENCIA -->
+  <label for="urgencia">Nivel de urgencia (1 = tranquilo / 10 = urgente):</label>
+  <input type="range" id="urgencia" name="urgencia" min="1" max="10" step="1">
+  <br><br>
+
+  <!-- SECCIÓN DESPLEGABLE DE INFORMACIÓN EXTRA -->
+  <details>
+    <summary>Otros comentarios</summary>
+    <p>Puedes escribir más información o enlaces de ejemplo en la descripción anterior.</p>
+  </details>
+  <br><br>
+
+  <!-- BOTÓN DE ENVÍO -->
+  <button type="submit">Enviar solicitud</button>
+
+</form>

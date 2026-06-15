@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jack</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Encabezado de la página -->
+    <header>
+        <h1>Jack CV</h1>
+        <p>Bienvenido a mi portafolio personal. Aquí encontrarás mi información, mis proyectos y mis formas de contacto.</p>
+    </header>
+    <!-- Menú de navegación -->
+    <nav class="nav">
+    <ul class="nav__list">
+        <li><a class="nav__link" href="#sobre-mi">Sobre mí</a></li>
+        <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
+        <li><a class="nav__link" href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+    <main>
+        <!-- Sección sobre mí -->
+        <section id="sobre-mi"  class="section section--light">
+            <h2>Sobre mí</h2>
+            <p>Hola, soy Jack, un estudiante apasionado por el desarrollo web y el diseño digital. Me encanta aprender, crear y mejorar constantemente.</p>
+
+            <blockquote>
+                <p>"El único modo de hacer un gran trabajo es amar lo que haces." – Steve Jobs</p>
+            </blockquote>
+
+            <h3>Habilidades</h3>
+            <ul>
+                <li>HTML y CSS</li>
+                <li>Diseño UX/UI</li>
+                <li>Fotografía y edición</li>
+            </ul>
+        </section>
+
+        <!-- Sección de proyectos -->
+        <section id="proyectos" class="section section--dark">
+            <h2>Proyectos</h2>
+
+            <div class="filtros">
+                <button class="btn-filtro activo" data-filtro="todos">Todos</button>
+                <button class="btn-filtro" data-filtro="fotografia">Fotografía</button>
+                <button class="btn-filtro" data-filtro="web">Web</button>
+                <button class="btn-filtro" data-filtro="branding">Branding</button>
+                <button class="btn-filtro" data-filtro="audiovisual">Audiovisual</button>
+            </div>
+
+            <article class="tarjeta-proyecto" data-categoria="fotografia">
+                <h3>Proyecto: Fotografía Lightpainting</h3>
+                <figure>
+                    <a href="lightpainting.html">
+                        <img src="multimedia/Imagen/COPA.JPG" alt="Fotografía creativa lightpainting" width="350">
+                    </a>
+                    <figcaption>Serie de fotografías experimentales usando técnicas de <a href="lightpainting.html" class="link-subrayado">lightpainting</a>.</figcaption>
+                </figure>
+            </article>
+
+            <article class="tarjeta-proyecto" data-categoria="web">
+                <h3>Proyecto: Diseño de páginas web</h3>
+                <figure>
+                    <a href="paginas_web.html">
+                        <img src="multimedia/Imagen/EMNI.pg.web.jpg" alt="Diseño de tipografía personalizada" width="350">
+                    </a>
+                    <figcaption>Diseño de paginas web personalizada inspirada en formas geométricas. Puedes ver el proceso completo en mi <a href="paginas_web.html" class="link-subrayado"> desarrollo de páginas web</a>.</figcaption>
+                </figure>
+            </article>
+
+            <article class="tarjeta-proyecto" data-categoria="branding">
+                <h3>Proyecto: Branding </h3>
+                <figure>
+                    <a href="branding.html">
+                        <img src="multimedia/Imagen/giannis_logo_transparente.png" alt="Edición de vídeo creativa" width="350">
+                    </a>
+                    <figcaption>Creación de branding estratégico para marcas con propósito y proyectos personales. Puedes ver algunos ejemplos en mi <a href="branding.html" class="link-subrayado">Aquí</a>.</figcaption>
+                </figure>
+            </article>
+        
+            <article class="tarjeta-proyecto" data-categoria="audiovisual">
+                <h3>Proyecto: Audiovisual </h3>
+                <figure>
+                    <a href="audiovisual.html">
+                        <video src="multimedia/Video/EJERCICIO_COHETE.mp4"  controls width="400"width="350">
+                    </a>
+                    <figcaption>Explorando la fusión entre narrativa visual y movimiento. Un vistazo a la edición dinámica diseñada para captar la atención en los primeros tres segundos. Haz clic <a href="audiovisual.html" class="link-subrayado">aquí</a> para ver el caso de los estudios por completo.</figcaption>
+                </figure>
+            </article>
+
+
+            <article class="tarjeta-proyecto" data-categoria="video">
+                <h3>Vídeo de presentación</h3>
+                <figure>
+                    <video src="multimedia/video/Netflix.mp4" controls width="400">
+                        Tu navegador no soporta el elemento de video.
+                    </video>
+                    <figcaption>Esto es un breve vídeo personal de presentación.
+                    Tambien tengo un canal de <a href="https://www.youtube.com/@marcocreativo">Youtube</a> que dejo algunos tutoriales,  analiso páginas webs, tipografías entre otras cosas. </figcaption>
+                </figure>
+            </article>
+        </section>
+        <!-- Sección sobre mí -->
+        <section id="pagina-web" class="section section--accent">
+            <h3>Te ayudo con tu pagina web</h3>
+            <p>¿Necesitas una página web profesional y atractiva? Puedo ayudarte a crearla desde cero, adaptada a tus necesidades y objetivos. <a href="desarrollo_web.html">Te ayudo con tu página aquí</a></p>
+        </section>
+        <div class="cta">
+            <a href="desarrollo_web.html" class="button">Solicitar página web</a>
+        </div>
+    </main>
+
+    <!-- Pie de página con información de contacto -->
+    <footer id="contacto" class="footer">
+        <h2>Contacto</h2>
+        <address>
+            Email📧: <a href="mailto:jjack@gmail.com">jjack@gmail.com</a><br>
+            Teléfono📞: <a href="tel:+34123456789">+34123456789</a><br>
+            Instagram📷: <a href="https://www.instagram.com/jjack" target="_blank">@jjack</a><br>
+            Twitter (X)🗣️: <a href="https://www.twitter.com/jjack" target="_blank">@jjack</a>
+        </address>
+        <p>© 2025 Portafolio de Jack</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+        
